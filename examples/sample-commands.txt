@@ -1,0 +1,7 @@
+Google Review Link Builder - sample commands (fictional values)
+Business name: Example Bakery
+Place ID: ChIJFictionalExamplePlaceId123
+python3 google_review_link_builder.py --place-id ChIJFictionalExamplePlaceId123 --business-name "Example Bakery"
+python3 google_review_link_builder.py --place-id ChIJFictionalExamplePlaceId123 --business-name "Example Bakery" --customer-name Maria --qr
+python3 google_review_link_builder.py --place-id ChIJFictionalExamplePlaceId123 --business-name "Example Bakery" --format whatsapp
+python3 google_review_link_builder.py --help
